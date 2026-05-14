@@ -1,0 +1,21 @@
+{
+  "name": "Adil Hussein — Flutter Developer",
+  "short_name": "Adil Portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020818",
+  "theme_color": "#3b82f6",
+  "description": "Senior Flutter Developer Portfolio — 7+ years, 35+ apps",
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

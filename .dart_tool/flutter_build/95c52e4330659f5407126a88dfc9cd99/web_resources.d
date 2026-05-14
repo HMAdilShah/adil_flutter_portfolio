@@ -1,0 +1,1 @@
+ /Users/adil/Downloads/adil_flutter_portfolio\ 2/build/web/manifest.json:  /Users/adil/Downloads/adil_flutter_portfolio\ 2/web/index.html /Users/adil/Downloads/adil_flutter_portfolio\ 2/web/manifest.json

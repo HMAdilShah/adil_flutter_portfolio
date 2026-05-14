@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="/">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="H. M. Adil Hussein — Senior Flutter Developer Portfolio. 7+ years, 35+ apps.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:title" content="Adil Hussein — Flutter Developer">
+  <meta property="og:description" content="Senior Flutter Developer · 7+ years · 35+ apps shipped">
+  <title>Adil Hussein — Flutter Developer</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { background-color: #020818; margin: 0; }
+    #loading {
+      position: fixed; inset: 0;
+      background: #020818;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      z-index: 9999;
+    }
+    .loader-ring {
+      width: 48px; height: 48px;
+      border: 3px solid rgba(59,130,246,0.15);
+      border-top-color: #3b82f6;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .loader-text {
+      margin-top: 16px;
+      font-family: sans-serif;
+      font-size: 13px;
+      color: #3b82f6;
+      letter-spacing: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">
+    <div class="loader-ring"></div>
+    <div class="loader-text">LOADING</div>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', () => {
+      document.getElementById('loading').style.opacity = '0';
+      document.getElementById('loading').style.transition = 'opacity 0.4s';
+      setTimeout(() => document.getElementById('loading').remove(), 400);
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
