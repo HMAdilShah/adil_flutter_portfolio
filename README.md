@@ -8,7 +8,7 @@ A stunning, responsive Flutter portfolio app built for **web, Android & iOS**.
 - **GetX** state management + named route navigation (browser back/forward works)
 - **WhatsApp direct link** — opens WhatsApp with pre-typed message
 - **Fully responsive** — mobile, tablet, desktop layouts
-- **All 11 projects** with real screenshots, descriptions, category tags, year
+- **Projects** with real screenshots, descriptions, category tags, year
 - **Expandable project cards** with hover animations
 - **Auto-rotating hero showcase** with thumbnail strip
 - **Animated skill bars** with staggered delays
